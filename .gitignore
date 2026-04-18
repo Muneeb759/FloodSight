@@ -1,0 +1,50 @@
+# Environment variables (contains sensitive credentials)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (too large for git)
+data/raw/
+data/clipped/
+data/dem/
+data/features/
+data/ghsl/
+data/imerg/
+data/masks/
+data/osm/
+data/polygons/
+data/raw/
+data/sentinel/
+data/unosat/
+
+Documents/
+
+*.nc
+*.hdf5
+*.h5
+
+# Logs
+*.log
+failed_granules.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

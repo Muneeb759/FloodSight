@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed 's/.*\\\\.//')",
+      "Bash(python3 -c \"import json; f=open\\('notebooks/01_urban_mask.ipynb'\\); d=json.load\\(f\\); print\\('\\\\n'.join\\([c.get\\('source', ['']\\)[0] for c in d.get\\('cells', []\\) if c.get\\('cell_type'\\)=='markdown']\\)\\)\")",
+      "Bash(xxd)",
+      "mcp__ide__getDiagnostics",
+      "Bash(python *)",
+      "Bash(jupyter nbconvert *)",
+      "Bash([ -f C:\\\\\\\\Users\\\\\\\\munee\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\claude\\\\\\\\F--FYDP-FloodSight-Project-Final-project-FloodSight\\\\\\\\fce05de0-c1f6-4b18-82b7-0de6c7771294\\\\\\\\tasks\\\\\\\\b3yl2jymj.done ])"
+    ]
+  }
+}
