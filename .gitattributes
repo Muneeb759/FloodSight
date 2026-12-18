@@ -1,0 +1,2 @@
+# Generated Folium dashboards: exclude from language stats
+outputs/*.html linguist-generated=true
