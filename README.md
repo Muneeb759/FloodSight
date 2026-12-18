@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org)
 [![LightGBM](https://img.shields.io/badge/Model-LightGBM-green)](https://lightgbm.readthedocs.io)
 [![Folium](https://img.shields.io/badge/Dashboard-Folium-orange)](https://python-visualization.github.io/folium/)
-[![License](https://img.shields.io/badge/License-Academic-lightgrey)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-7F5AF0)](LICENSE)
 
 > Final Year Project | Dawood University of Engineering and Technology  
 > Department of Computer Science | Supervised by Dr. Asma Sanam Larik
@@ -167,3 +167,7 @@ IMERG underestimates by 2–3×. 5mm/hr IMERG ≈ 15mm/hr actual — consistent 
 ## Academic Use
 
 This project is submitted as a Final Year Project (FYP-2) at Dawood University of Engineering and Technology, 2026. If you reference this work, please cite accordingly.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
